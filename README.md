@@ -24,10 +24,10 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 <div align="center">
 
 <a href="https://mustafa-github-avtivity.netlify.app/">
-  <img src="https://img.shields.io/badge/OPEN-GITHUB%20ACTIVITY%20DASHBOARD-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub Activity Dashboard">
+  <img src="./activity-preview.png" width="100%" alt="Mustafa GitHub Activity Dashboard">
 </a>
 
-**My GitHub activity dashboard**
+*Click the dashboard to view live GitHub activity.*
 
 </div>
 
