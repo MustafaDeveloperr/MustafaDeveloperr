@@ -23,9 +23,14 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
 <div align="center">
 
-<a href="https://mustafa-github-avtivity.netlify.app/">
-  <img src="./activity-preview.png" width="100%" alt="Mustafa GitHub Activity Dashboard">
-</a>
+ <iframe
+  src="https://mustafa-github-avtivity.netlify.app/"
+  width="100%"
+  height="650"
+  frameborder="0"
+  scrolling="no"
+  style="border: none; border-radius: 12px;">
+</iframe>
 
 *Click the dashboard to view live GitHub activity.*
 
