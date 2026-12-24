@@ -11,9 +11,6 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 <a href="https://github.com/MustafaDeveloperr">
   <img src="https://img.shields.io/badge/GitHub-MustafaDeveloperr-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </a>
-<a href="https://mustafa-github-avtivity.netlify.app/">
-  <img src="https://img.shields.io/badge/GitHub%20Activity-Live%20Dashboard-8B0000?style=flat-square&logo=github&logoColor=white" alt="GitHub Activity">
-</a>
 
 </div>
 
@@ -23,16 +20,9 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
 <div align="center">
 
- <iframe
-  src="https://mustafa-github-avtivity.netlify.app/"
-  width="100%"
-  height="650"
-  frameborder="0"
-  scrolling="no"
-  style="border: none; border-radius: 12px;">
-</iframe>
-
-*Click the dashboard to view live GitHub activity.*
+<a href="https://mustafa-github-avtivity.netlify.app/">
+  <img src="https://img.shields.io/badge/GitHub%20Activity-OPEN%20DASHBOARD-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity Dashboard">
+</a>
 
 </div>
 
