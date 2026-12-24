@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://i.yourimageshare.com/Xu3L831uuV.gif" width="100vh" alt="Demo">
+<img src="https://i.yourimageshare.com/Xu3L831uuV.gif" width="100%" alt="Demo">
 
 # Mustafa
 
@@ -11,8 +11,41 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 <a href="https://github.com/MustafaDeveloperr">
   <img src="https://img.shields.io/badge/GitHub-MustafaDeveloperr-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </a>
+<a href="https://mustafa-github-avtivity.netlify.app/">
+  <img src="https://img.shields.io/badge/GitHub%20Activity-Live%20Dashboard-8B0000?style=flat-square&logo=github&logoColor=white" alt="GitHub Activity">
+</a>
 
 </div>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<a href="https://mustafa-github-avtivity.netlify.app/">
+  <img src="https://img.shields.io/badge/OPEN-GITHUB%20ACTIVITY%20DASHBOARD-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub Activity Dashboard">
+</a>
+
+**My GitHub activity dashboard**
+
+</div>
+
+---
+
+## 👨‍💻 Hakkımda
+
+- 💻 Full Stack geliştirme
+- 📱 Android uygulama geliştirme
+- 🌐 Web teknolojileri
+- 🐧 Linux
+- ⚡ Açık kaynak projeler
+
+Yeni teknolojiler öğreniyor, fikirleri gerçek projelere dönüştürüyorum.
+
+---
+
+## 🔥 GitHub Streak
 
 <p align="center">
   <img
@@ -20,18 +53,6 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
     alt="GitHub Streak"
   />
 </p>
-
----
-
-## 👨‍💻 Hakkımda
-
-* 💻 Full Stack geliştirme
-* 📱 Android uygulama geliştirme
-* 🌐 Web teknolojileri
-* 🐧 Linux
-* ⚡ Açık kaynak projeler
-
-Yeni teknolojiler öğreniyor, fikirleri gerçek projelere dönüştürüyorum.
 
 ---
 
