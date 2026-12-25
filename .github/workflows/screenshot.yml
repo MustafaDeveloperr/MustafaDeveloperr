@@ -1,0 +1,48 @@
+name: Update Dashboard Screenshot
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Her saat başı (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install playwright
+          npx playwright install --with-deps chromium
+
+      - name: Capture dashboard
+        run: |
+          mkdir -p assets
+          node -e '
+            const { chromium } = require("playwright");
+            (async () => {
+              const browser = await chromium.launch();
+              const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+              await page.goto("https://mustafa-github-avtivity.netlify.app/", { waitUntil: "networkidle" });
+              await page.waitForTimeout(1500);
+              await page.screenshot({ path: "assets/dashboard.png", fullPage: false });
+              await browser.close();
+            })();
+          '
+
+      - name: Commit updated image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dashboard.png
+          git diff --staged --quiet || git commit -m "chore: update activity dashboard screenshot"
+          git push

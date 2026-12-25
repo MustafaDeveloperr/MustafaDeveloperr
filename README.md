@@ -9,7 +9,7 @@
 Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
 <a href="https://github.com/MustafaDeveloperr">
-  <img src="https://img.shields.io/badge/GitHub-MustafaDeveloperr-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="/software.gif" alt="GitHub">
 </a>
 
 </div>
