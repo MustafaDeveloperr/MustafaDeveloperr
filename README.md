@@ -8,9 +8,6 @@
 
 Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
-<a href="https://github.com/MustafaDeveloperr">
-  <img src="/software.gif" alt="GitHub">
-</a>
 
 </div>
 
