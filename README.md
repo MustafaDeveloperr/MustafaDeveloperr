@@ -17,9 +17,9 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
 <div align="center">
 
-<a href="https://mustafa-github-avtivity.netlify.app/">
-  <img src="https://img.shields.io/badge/GitHub%20Activity-OPEN%20DASHBOARD-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity Dashboard">
-</a>
+
+  <img src="assets/dashboard.png" alt="GitHub Activity Dashboard">
+
 
 </div>
 
@@ -27,24 +27,9 @@ Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
 
 ## 👨‍💻 Hakkımda
 
-- 💻 Full Stack geliştirme
-- 📱 Android uygulama geliştirme
-- 🌐 Web teknolojileri
-- 🐧 Linux
-- ⚡ Açık kaynak projeler
 
-Yeni teknolojiler öğreniyor, fikirleri gerçek projelere dönüştürüyorum.
 
 ---
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img
-    src="https://camo.githubusercontent.com/cb2bbbea377fb78edea107c4256df927eeffeea1dc5b67856a0a736db9dbe4dc/68747470733a2f2f73747265616b2d73746174732e64656d6f6c61622e636f6d3f757365723d4d757374616661446576656c6f70657272267468656d653d746f6b796f6e6967687426686964655f626f726465723d74727565"
-    alt="GitHub Streak"
-  />
-</p>
 
 ---
 
