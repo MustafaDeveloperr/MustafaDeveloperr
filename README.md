@@ -1,12 +1,12 @@
  <div align="center">
 
-<img src="https://i.yourimageshare.com/Xu3L831uuV.gif" width="100%" alt="Demo">
 
 # Mustafa
 
-**Full Stack Developer · Android Developer**
+**Vibe Coder**
 
-Web teknolojileri, Android ve açık kaynak projeler üzerine çalışıyorum.
+<img src="https://i.yourimageshare.com/Xu3L831uuV.gif" width="100%" alt="Demo">
+
 
 
 </div>
