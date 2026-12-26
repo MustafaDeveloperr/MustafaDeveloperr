@@ -28,6 +28,10 @@
 
 ## 👨‍💻 Hakkımda
 
+Merhaba ben Mustafa, 14 Yaşındayım ve Vibe Coding ile uğraşıyorum 
+- Web Developer
+- Fedora Linux
+- Vibe Coding
 
 
 ---
