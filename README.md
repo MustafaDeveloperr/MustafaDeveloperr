@@ -13,10 +13,11 @@
 
 ---
 
-## 📊 GitHub Activity
+
 
 <div align="center">
-
+ 
+# GitHub Activity
 
   <img src="assets/dashboard.png" alt="GitHub Activity Dashboard">
 
